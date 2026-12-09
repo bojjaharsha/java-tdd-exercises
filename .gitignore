@@ -1,0 +1,9 @@
+# Maven build output
+target/
+
+# IDE / OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+*.class
